@@ -1,0 +1,196 @@
+{
+  "schemaVersion": "agid-ocean-related-repositories-v0.1",
+  "repository": "agid-southern",
+  "relatedRepositories": [
+    {
+      "repository": "agid-southern-amundsen-sea",
+      "kind": "sea-child",
+      "ocean": "southern",
+      "seaId": "amundsen-sea",
+      "seaName": "Amundsen Sea",
+      "parentRepository": "agid-southern",
+      "boundary": {
+        "n": -60,
+        "s": -85,
+        "w": -150,
+        "e": -120
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Amundsen Sea; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-southern-bellingshausen-sea",
+      "kind": "sea-child",
+      "ocean": "southern",
+      "seaId": "bellingshausen-sea",
+      "seaName": "Bellingshausen Sea",
+      "parentRepository": "agid-southern",
+      "boundary": {
+        "n": -60,
+        "s": -85,
+        "w": -120,
+        "e": -60
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Bellingshausen Sea; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-southern-davis-sea",
+      "kind": "sea-child",
+      "ocean": "southern",
+      "seaId": "davis-sea",
+      "seaName": "Davis Sea",
+      "parentRepository": "agid-southern",
+      "boundary": {
+        "n": -60,
+        "s": -85,
+        "w": 60,
+        "e": 90
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Davis Sea; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-southern-dumont-d-urville-sea",
+      "kind": "sea-child",
+      "ocean": "southern",
+      "seaId": "dumont-d-urville-sea",
+      "seaName": "Dumont D'Urville Sea",
+      "parentRepository": "agid-southern",
+      "boundary": {
+        "n": -60,
+        "s": -85,
+        "w": 90,
+        "e": 120
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Dumont D'Urville Sea; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-southern-lazarev-sea",
+      "kind": "sea-child",
+      "ocean": "southern",
+      "seaId": "lazarev-sea",
+      "seaName": "Lazarev Sea",
+      "parentRepository": "agid-southern",
+      "boundary": {
+        "n": -60,
+        "s": -85,
+        "w": 0,
+        "e": 30
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Lazarev Sea; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-southern-mawson-sea",
+      "kind": "sea-child",
+      "ocean": "southern",
+      "seaId": "mawson-sea",
+      "seaName": "Mawson Sea",
+      "parentRepository": "agid-southern",
+      "boundary": {
+        "n": -60,
+        "s": -85,
+        "w": 120,
+        "e": 150
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Mawson Sea; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-southern-riiser-larsen-sea",
+      "kind": "sea-child",
+      "ocean": "southern",
+      "seaId": "riiser-larsen-sea",
+      "seaName": "Riiser-Larsen Sea",
+      "parentRepository": "agid-southern",
+      "boundary": {
+        "n": -60,
+        "s": -85,
+        "w": 30,
+        "e": 60
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Riiser-Larsen Sea; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-southern-ross-sea",
+      "kind": "sea-child",
+      "ocean": "southern",
+      "seaId": "ross-sea",
+      "seaName": "Ross Sea",
+      "parentRepository": "agid-southern",
+      "boundary": {
+        "n": -60,
+        "s": -85,
+        "w": 150,
+        "e": -150
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Ross Sea; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-southern-southern-ocean",
+      "kind": "sea-child",
+      "ocean": "southern",
+      "seaId": "southern-ocean",
+      "seaName": "Southern Ocean",
+      "parentRepository": "agid-southern",
+      "boundary": {
+        "n": -60,
+        "s": -90,
+        "w": -180,
+        "e": 180
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Southern Ocean; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    },
+    {
+      "repository": "agid-southern-weddell-sea",
+      "kind": "sea-child",
+      "ocean": "southern",
+      "seaId": "weddell-sea",
+      "seaName": "Weddell Sea",
+      "parentRepository": "agid-southern",
+      "boundary": {
+        "n": -60,
+        "s": -85,
+        "w": -60,
+        "e": 0
+      },
+      "stage": "wave-1-sea-logical-plan",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Physical sea-area repositories stay logical until source licensing, boundary precision, maintainers, and pull-request pressure justify creation.",
+      "description": "Planned AGID marine pack for Weddell Sea; stores names, coarse boundary or bbox, adjacency, source metadata, and quality gates only."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "agid-ocean-index-repository-manifest-v0.1",
+  "repository": "agid-southern",
+  "kind": "ocean-index",
+  "owner": "dawnportinfo-design",
+  "canonicalDomain": "ocean",
+  "ocean": "southern",
+  "stage": "wave-0-index",
+  "dataReady": true,
+  "sourcePlanVersion": "agid-ocean-repository-creation-plan-v1",
+  "generatedAt": "2026-06-29T05:44:35.474Z",
+  "privacy": {
+    "rawAddressStorage": false,
+    "recipientStorage": false,
+    "precisePrivateCoordinates": false,
+    "witnessMaterial": false,
+    "proofSecrets": false,
+    "privateKeys": false
+  },
+  "relatedRepositories": [
+    {
+      "repository": "agid-southern-amundsen-sea",
+      "kind": "sea-child",
+      "ocean": "southern",
+      "seaId": "amundsen-sea",
+      "seaName": "Amundsen Sea",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-southern-bellingshausen-sea",
+      "kind": "sea-child",
+      "ocean": "southern",
+      "seaId": "bellingshausen-sea",
+      "seaName": "Bellingshausen Sea",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-southern-davis-sea",
+      "kind": "sea-child",
+      "ocean": "southern",
+      "seaId": "davis-sea",
+      "seaName": "Davis Sea",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-southern-dumont-d-urville-sea",
+      "kind": "sea-child",
+      "ocean": "southern",
+      "seaId": "dumont-d-urville-sea",
+      "seaName": "Dumont D'Urville Sea",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-southern-lazarev-sea",
+      "kind": "sea-child",
+      "ocean": "southern",
+      "seaId": "lazarev-sea",
+      "seaName": "Lazarev Sea",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-southern-mawson-sea",
+      "kind": "sea-child",
+      "ocean": "southern",
+      "seaId": "mawson-sea",
+      "seaName": "Mawson Sea",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-southern-riiser-larsen-sea",
+      "kind": "sea-child",
+      "ocean": "southern",
+      "seaId": "riiser-larsen-sea",
+      "seaName": "Riiser-Larsen Sea",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-southern-ross-sea",
+      "kind": "sea-child",
+      "ocean": "southern",
+      "seaId": "ross-sea",
+      "seaName": "Ross Sea",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-southern-southern-ocean",
+      "kind": "sea-child",
+      "ocean": "southern",
+      "seaId": "southern-ocean",
+      "seaName": "Southern Ocean",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-southern-weddell-sea",
+      "kind": "sea-child",
+      "ocean": "southern",
+      "seaId": "weddell-sea",
+      "seaName": "Weddell Sea",
+      "stage": "wave-1-sea-logical-plan",
+      "dataReady": false
+    }
+  ]
+}
